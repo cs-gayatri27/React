@@ -1,0 +1,78 @@
+/* WhyBuy.css */
+.whybuy {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 100px;
+  background: #fff;
+  flex-wrap: wrap; /* makes it responsive */
+}
+
+.whybuy-left {
+  max-width: 600px;
+}
+
+.whybuy-left h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.whybuy-left h2 {
+  font-size: 36px;
+  color: #4caf50;
+  margin-bottom: 25px;
+}
+
+.whybuy-left p {
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.download-btn {
+  background: grey;
+  border: none;
+  padding: 14px 24px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  color: white;
+  transition: background 0.3s ease;
+}
+
+.download-btn:hover {
+  background: #e0e0e0;
+  color: #222;
+}
+
+.platforms {
+  margin-top: 20px;
+  color: #777;
+  font-size: 15px;
+}
+
+.platforms .icons {
+  margin-left: 10px;
+  font-size: 20px;
+}
+
+.whybuy-right {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.tablet {
+  padding: 20px;
+  border-radius: 24px;
+  background: none; /* removed background to avoid double border effect */
+  box-shadow: 0 0 15px rgba(0,0,0,0.15); /* subtle shadow instead */
+}
+
+.tablet img {
+  width: 280px;
+  border-radius: 12px;
+  border: none; /* ensures no extra border */
+  display: block;
+}

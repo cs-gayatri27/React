@@ -1,0 +1,42 @@
+/* FeaturesGrid.css */
+.features-container {
+  background-color:white;
+  color: black;
+  text-align: center;
+  padding: 40px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.features-container h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.features-container p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: black;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  justify-items: center;
+}
+
+.feature-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.label {
+  font-size: 16px;
+  color: black;
+}

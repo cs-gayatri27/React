@@ -1,0 +1,66 @@
+.hero {
+  height: 100vh;
+  background-image: url("https://www.w3schools.com/w3images/app.jpg"); /* your image */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.overlay {
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.55);
+  padding: 30px 40px;
+  border-radius: 12px;
+  max-width: 420px;
+}
+
+.hero-content h1 {
+  color: #fff;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  color: #ddd;
+  margin-bottom: 20px;
+}
+
+.download-btn {
+  background: #6bb36b;
+  color: #fff;
+  border: none;
+  padding: 14px 22px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.download-btn:hover {
+  background: #5aa45a;
+}
+
+.icons {
+  margin-left: 8px;
+}
+
+.tour-btn {
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.tour-btn:hover {
+  opacity: 0.85;
+}

@@ -1,0 +1,32 @@
+.clarity {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  padding: 100px;
+  background: #f7f7f7;
+}
+
+.clarity-image img {
+  width: 320px;
+  border-radius: 16px;
+}
+
+.clarity-content {
+  max-width: 650px;
+}
+
+.clarity-content h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.clarity-content h2 {
+  font-size: 36px;
+  color: #f44336;
+  margin-bottom: 25px;
+}
+
+.clarity-content p {
+  color: #444;
+  line-height: 1.7;
+}
